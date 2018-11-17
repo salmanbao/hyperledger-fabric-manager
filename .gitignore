@@ -9,3 +9,5 @@ server/static/css/
 server/static/js/
 server/server
 server/dist
+config.bat
+node_modules
